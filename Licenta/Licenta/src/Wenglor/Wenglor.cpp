@@ -24,11 +24,9 @@ void InitWenglor()
 int ReadWenglor()
 {
     if(digitalRead(WENGLOR_PIN) == HIGH){
-        Serial.println("Obiect detectat de senzorul Wenglor.");
         return 1; 
     }
     else{
-        Serial.println("Niciun obiect detectat de senzorul Wenglor.");
         return 0; 
 
     }

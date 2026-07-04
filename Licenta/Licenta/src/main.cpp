@@ -235,7 +235,11 @@ void loop()
       static bool objectDetected = false;
       if(!objectDetected)
       {
-          ConveyorIN_ON();
+          Serial.println(systemStarted);
+          if(systemStarted)
+            ConveyorIN_ON();
+          else
+            ConveyorIN_OFF();
           if(ReadWenglor())
           {
               objectDetected = true;

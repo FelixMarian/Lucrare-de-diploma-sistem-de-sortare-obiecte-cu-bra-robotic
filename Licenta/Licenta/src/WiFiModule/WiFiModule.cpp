@@ -169,10 +169,10 @@ void handleAppMessage(String cmd)
   Serial.println(cmd);
 
   if (cmd == "0x20") {
-    lastCommand = 1;
+    systemStarted = true;
   }
   else if (cmd == "0x2") {
-    lastCommand = 2;
+    systemStarted = false;
   }
   else if (cmd == "0x4") {
     lastCommand = 3;
@@ -182,12 +182,6 @@ void handleAppMessage(String cmd)
   }
   else if (cmd == "0x10") {
     lastCommand = 5;
-  }
-  else if (cmd == "0x02") {
-    systemStarted = true;
-  }
-  else if (cmd == "0x002") {
-    systemStarted = false;
   }
   else {
     lastCommand = 0;

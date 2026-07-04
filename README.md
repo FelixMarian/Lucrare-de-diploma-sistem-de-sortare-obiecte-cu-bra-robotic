@@ -57,6 +57,14 @@ Proiect/
 └── README.md
 ```
 
+## Montajul schemei electronice
+
+Înainte de încărcarea și rularea aplicației pe microcontrolerul ESP32, trebuie realizat montajul schemei electronice a sistemului. Schema electronică este disponibilă în folderul `Documentatie` și trebuie consultată pentru conectarea corectă a tuturor componentelor hardware.
+
+Montajul presupune conectarea microcontrolerului ESP32 cu senzorii de culoare TCS3200, senzorul Wenglor, modulul PCA9685, servomotoarele, releele pentru benzile transportoare și banda LED RGB NeoPixel. De asemenea, trebuie respectate tensiunile de alimentare specifice fiecărei componente și trebuie verificată izolarea conexiunilor electrice înainte de alimentarea sistemului.
+
+După finalizarea montajului, se recomandă testarea individuală a componentelor în modul `DEVEL`, pentru verificarea funcționării corecte a senzorilor, releelor, servomotoarelor și benzii LED.
+
 ## Componenta ESP32
 
 Codul pentru microcontrolerul ESP32 este realizat în C/C++ și este organizat modular. Fiecare componentă hardware importantă are un modul software dedicat.
@@ -177,21 +185,24 @@ Aplicația poate fi instalată în două moduri:
 
 ## Pași de lansare și utilizare a aplicației
 
-1. Se alimentează sistemul hardware.
-2. Se pornește microcontrolerul ESP32.
-3. Se verifică în monitorul serial adresa IP primită de ESP32.
-4. Se deschide aplicația mobilă.
-5. Dacă adresa IP afișată în aplicație nu corespunde cu cea a ESP32, se apasă butonul `Change IP` și se introduce adresa corectă.
-6. După stabilirea conexiunii, aplicația afișează starea `Connected`.
-7. Se configurează cele trei culori prin butoanele dedicate:
+1. Se realizează montajul schemei electronice conform schemei disponibile în documentație.
+2. Se verifică alimentarea componentelor și conexiunile electrice.
+3. Se alimentează sistemul hardware.
+4. Se pornește microcontrolerul ESP32.
+5. Se verifică în monitorul serial adresa IP primită de ESP32.
+6. Se deschide aplicația mobilă.
+7. Dacă adresa IP afișată în aplicație nu corespunde cu cea a ESP32, se apasă butonul `Change IP` și se introduce adresa corectă.
+8. După stabilirea conexiunii, aplicația afișează starea `Connected`.
+9. Se configurează cele trei culori prin butoanele dedicate:
 
    * `Configurare Culoare 1`;
    * `Configurare Culoare 2`;
    * `Configurare Culoare 3`.
-8. După configurarea culorilor, se pornește sistemul prin butonul `Start`.
-9. Sistemul detectează, citește și sortează cutiile automat.
-10. Statisticile de sortare sunt afișate în aplicația mobilă.
-11. Sistemul poate fi oprit prin butonul `Stop`.
+
+10. După configurarea culorilor, se pornește sistemul prin butonul `Start`.
+11. Sistemul detectează, citește și sortează cutiile automat.
+12. Statisticile de sortare sunt afișate în aplicația mobilă.
+13. Sistemul poate fi oprit prin butonul `Stop`.
 
 ## Moduri de lucru
 
